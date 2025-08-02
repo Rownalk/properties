@@ -1,0 +1,53 @@
+body {
+      height: 2000px;
+      padding: 40px;
+      font-family: Arial, sans-serif;
+    }
+
+    .box {
+      width: 150px;
+      height: 100px;
+      color: white;
+      text-align: center;
+      line-height: 100px;
+      font-weight: bold;
+    }
+
+    .static-box {
+      background-color: gray;
+      position: static;
+    }
+
+    .relative-box {
+      background-color: blue;
+      position: relative;
+      top: 20px;
+      left: 30px;
+    }
+
+    .absolute-box {
+      background-color: green;
+      position: absolute;
+      top: 150px;
+      left: 100px;
+    }
+
+    .fixed-box {
+      background-color: red;
+      position: fixed;
+      top: 20px;
+      right: 20px;
+    }
+
+    .sticky-box {
+      background-color: purple;
+      position: sticky;
+      top: 0;
+    }
+
+    .container {
+      position: relative;
+      border: 2px dashed black;
+      padding: 10px;
+      height: 300px;
+    }
